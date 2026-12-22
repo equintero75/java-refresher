@@ -1,5 +1,7 @@
 package refresher;
 
+import jdk.swing.interop.SwingInterOpUtils;
+
 import java.util.Locale;
 
 public class Warmups {
@@ -50,6 +52,7 @@ public class Warmups {
 //        System.out.println(fizzBuzz(15));
 //        System.out.println(fizzBuzz(17));
 //        System.out.println(reverse("pana"));
-        System.out.println(countVowels("paranguaricutirimicuaro"));
+//        System.out.println(countVowels("paranguaricutirimicuaro"));
+        System.out.println(new Order("Ana", "latte", Size.LARGE));
     }
 }
