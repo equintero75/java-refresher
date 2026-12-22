@@ -1,7 +1,5 @@
 package refresher;
 
-import jdk.swing.interop.SwingInterOpUtils;
-
 import java.util.Locale;
 
 public class Warmups {
@@ -10,7 +8,7 @@ public class Warmups {
     }
 
     static String fizzBuzz(int i) {
-        if (i % 3 == 0 & i % 5 == 0) {
+        if (i % 3 == 0 && i % 5 == 0) {
             return "FizzBuzz";
         }
         if (i % 3 == 0) {
