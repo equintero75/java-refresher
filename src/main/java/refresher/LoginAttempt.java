@@ -24,6 +24,10 @@ public class LoginAttempt {
         return ip;
     }
 
+    public LoginResult getResult() {
+        return result;
+    }
+
     public boolean isFailure(){
         return result == LoginResult.FAILURE;
     }
